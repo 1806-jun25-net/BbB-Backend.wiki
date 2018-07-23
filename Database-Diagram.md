@@ -17,7 +17,7 @@ Constraint PK_Destination Primary Key (Id));
 
 Create Table Driver (
 Id Int Identity Not Null,
-PersonId Int Not Null,
+UserId Int Not Null,
 Seats Int,
 MeetLoc NVarChar(16),
 Constraint PK_Driver Primary Key (Id),
