@@ -68,7 +68,7 @@ Constraint PK_ArchiveDrive Primary Key (Id),
 Constraint FK1_DriverId Foreign Key (DriverId) References Driver (Id),
 Constraint FK2_DestinationId Foreign Key (DestinationId) References Destination (Id));
 
-Create Table JoinerReview (
+Create Table UserReview (
 Id Int Identity Not Null,
 DriverId Int Not Null,
 UserId Int Not Null,
