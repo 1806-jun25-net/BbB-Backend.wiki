@@ -5,8 +5,8 @@ Id Int Identity Not Null,
 UserName NVarChar(16) Unique Not Null,
 EmailAddress NVarChar(30) Unique Not Null,
 Pass NVarChar(32) Not Null,
-Credit Decimal Not Null,
 Company NVarChar(20),
+Credit Decimal Not Null,
 Constraint PK_Usr Primary Key (Id));
 
 Create Table Destination (
@@ -21,7 +21,7 @@ UserId Int Not Null,
 Seats Int,
 MeetLoc NVarChar(16),
 Constraint PK_Driver Primary Key (Id),
-Constraint FK_Driver Foreign Key (PersonId) References Usr (Id));
+Constraint FK_Driver Foreign Key (UserId) References Usr (Id));
 
 Create Table Msg (
 Id Int Identity Not Null,
