@@ -74,10 +74,10 @@ DriverId Int Not Null,
 UserId Int Not Null,
 Rating Int Not Null,
 ArchiveDriveId Int Not Null,
-Constraint PK_JoinerReview Primary Key (Id),
-Constraint FK1_JoinerReview Foreign Key (DriverId) References Driver (Id),
-Constraint FK2_JoinerReview Foreign Key (UserId) References Usr (Id),
-Constraint FK3_JoinerReview Foreign Key (ArchiveDriveId) References ArchiveDrive (Id));
+Constraint PK_UserReview Primary Key (Id),
+Constraint FK1_UserReview Foreign Key (DriverId) References Driver (Id),
+Constraint FK2_UserReview Foreign Key (UserId) References Usr (Id),
+Constraint FK3_UserReview Foreign Key (ArchiveDriveId) References ArchiveDrive (Id));
 
 Create Table DriverReview (
 Id Int Identity Not Null,
